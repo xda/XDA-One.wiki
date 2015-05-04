@@ -31,7 +31,7 @@ This will set up the files in ~/android/XDA-One.
 
 #### Step 3: Import Project Into Android Studio
 
-Select "Import Project (Eclupse ADT, Gradle, etc)". Our project uses Gradle files for library management. This makes it easier to compile since required libraries are pulled and compiled automatically for use in XDA:One.
+Select "Import Project (Eclipse ADT, Gradle, etc)". Our project uses Gradle files for library management. This makes it easier to compile since required libraries are pulled and compiled automatically for use in XDA:One.
 
 ![Import Dialog](http://i.imgur.com/oxQgbC6.png)
 
