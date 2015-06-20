@@ -35,14 +35,12 @@ Select "Import Project (Eclipse ADT, Gradle, etc)". Our project uses Gradle file
 
 ![Import Dialog](http://i.imgur.com/oxQgbC6.png)
 
-Select the location ~/android/XDA-One
-
-#### Step 4: Build / Test
-
-Build the android app. Select "Build Variants" and ensure that "simpleDebug" is enabled. Android Studio should be importing the correct libraries in the background and automatically build the app for you.
+Select the location ~/android/XDA-One and it will start building Gradle project info.
 
 ![Gradle Info](http://i.imgur.com/VXES8id.png)
 
-Depending on your settings, you may also need to manually trigger the app build. If all was set up properly, you should have a working APK at ~/android/XDA-One/android/build/outputs/apk/android-basic-debug.apk
+#### Step 4: Build / Test
 
-You can then run it on your attached device, or launch an Android virtual device to test out the app. 
+To trigger the app build, click 'Build' from the menu and choose 'Generate Signed APK...'. Choose or create a keystore (http://developer.android.com/tools/publishing/app-signing.html#studio). Ensure that you select "debug" as 'Build Type' and "simple" as 'Flavor'. Once you hit 'Finish' Android Studio should be importing the correct libraries in the background and automatically build the app for you.
+
+If all was set up properly, you should have a working APK at ~/android/XDA-One/android/build/outputs/apk/android-basic-debug.apk (or the location you provided in the previous dialog) You can then run it on your attached device, or launch an Android virtual device to test out the app. 
